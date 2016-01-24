@@ -1,5 +1,5 @@
 ## Container 101
-Operational researchers have defined the "Container Loading Problem" as a fundamental problem of operating supply chains efficiently.  The problem simply expressed as a three-dimensional packing problem loading a subset of rectangular boxes into a rectangular container of fixed dimensions such that the volume of the packed boxes is maximized. 
+Operational researchers have defined the "**Container Loading Problem**" as a fundamental problem of operating supply chains efficiently.  The problem simply expressed as a three-dimensional packing problem loading a subset of rectangular boxes into a rectangular container of fixed dimensions such that the volume of the packed boxes is maximized. 
 
 <img src="https://github.com/ContainerAideR/Overview/blob/master/img/40container.png" width="200" height="100" />
 <img src="https://github.com/ContainerAideR/Overview/blob/master/img/loaded_container.png" width="200" height="100" />
