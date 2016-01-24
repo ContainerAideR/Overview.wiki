@@ -1,9 +1,9 @@
 ## Container 101
 Operational researchers have defined the "Container Loading Problem" as a fundamental problem of operating supply chains efficiently.  The problem simply expressed as a three-dimensional packing problem loading a subset of rectangular boxes into a rectangular container of fixed dimensions such that the volume of the packed boxes is maximized. 
 
-<img src="https://github.com/ContainerAideR/Overview/blob/master/img/40container.png" width="300" height="200" />
-<img src="https://github.com/ContainerAideR/Overview/blob/master/img/loaded_container.png" width="300" height="200" />
-<img src="https://github.com/ContainerAideR/Overview/blob/master/img/container2.png" width="300" height="200" />
+<img src="https://github.com/ContainerAideR/Overview/blob/master/img/40container.png" width="200" height="100" />
+<img src="https://github.com/ContainerAideR/Overview/blob/master/img/loaded_container.png" width="200" height="100" />
+<img src="https://github.com/ContainerAideR/Overview/blob/master/img/container2.png" width="200" height="100" />
 
 Seemingly simple iterating over possible combinations, item orientations and sub-grouping will exhaust resources,time and increase costs without achieving efficiencies.  Various computing algorithms have different fit conditions which make them appropriate to achieve the optimal solutions.  Adding additional practical constraints such as:
 * Loading Sequence
