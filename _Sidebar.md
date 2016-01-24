@@ -4,7 +4,7 @@
 
 ## [Amazon AWS]()
 
-## [Tutorial #1 - M.E.A.N. stack]()
+## [Tutorial #1 - M.E.A.N.]()
 
 ## [Tutorial #2 - MongoDB]()
 
