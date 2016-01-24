@@ -1,4 +1,3 @@
-# Purpose 
 Computational Aide to Finding the Perfect Fit.
 This Repo will Illustrate the usage and functions of the ContainerAideR suite of products with descriptions of the Architecture, Tutorials and references to the API calls.
 
