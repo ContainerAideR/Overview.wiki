@@ -5,9 +5,12 @@ Operational researchers have defined the "Container Loading Problem" as a fundam
 <img src="https://github.com/ContainerAideR/Overview/blob/master/img/loaded_container.png" width="200" height="100" />
 <img src="https://github.com/ContainerAideR/Overview/blob/master/img/container2.png" width="200" height="100" />
 
-Seemingly simple iterating over possible combinations, item orientations and sub-grouping will exhaust resources,time and increase costs without achieving efficiencies.  Various computing algorithms have different fit conditions which make them appropriate to achieve the optimal solutions.  Adding additional practical constraints such as:
+Seems simple to solve, but just iterating over possible combinations, item orientations and sub-grouping will exhaust resources,time and increase costs without achieving efficiencies.  Various computing algorithms have different conditions which make them appropriate to achieve the optimal solutions.  Adding an additional level of complexity with practical constraints such as:
 * Loading Sequence
 * Orientations
 * Stacking Orders
 * Load Bearing Capacity
 * Cargo Stability - Balance Control
+* Heterogenous or Identical items vs non-Heterogenous items.
+
+Through the power of computing a meta-heuristic approach can used in combination with a Greedy Randomized Adaptive Search Procedure (GRASP) algorithm. 
