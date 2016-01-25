@@ -14,7 +14,7 @@ Seems simple to solve, but just iterating over possible combinations, item orien
 * Weight Distribution
 * Weakly Heterogeneous, Identical items and non-Heterogeneous items.
 
-Through the power of computing a meta-heuristic approach can used in combination with a Greedy Randomized Adaptive Search Procedure (GRASP) algorithm. GRASP is an iterative procedure combining a constructive phase and an improvement phase. Maximal usage of the space is the objective of highest priority, and searching for the greatest level of unused space is the focus for the algorithm. 
+Through the power of computing a meta-heuristic approach can be used in combination with a Greedy Randomized Adaptive Search Procedure (GRASP) algorithm. GRASP is an iterative procedure combining a constructive phase and an improvement phase. Maximal usage of the space is the objective of highest priority, and searching for the greatest level of unused space is the focus for the algorithm. 
 
 There are many different heuristic approaches:
 * Wall building approach
