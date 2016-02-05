@@ -8,7 +8,7 @@
 
 ## [Data Analytics Platform](https://github.com/ContainerAideR/Overview/wiki/Analytical-Tools)
 
-## [Tutorial #1 - Sails](https://github.com/ContainerAideR/Overview/blob/master/tutorials/ContainerAideR-tutorial1.md)
+## [Tutorial #1 - Sails](https://github.com/ContainerAideR/sails.js)
 
 ## [Tutorial #2 - MongoDB]()
 
